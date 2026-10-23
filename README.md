@@ -6,7 +6,7 @@
 
 A small, beginner-friendly Python project that estimates **π** by throwing random "darts" at a square and counting how many land inside a quarter circle. It runs from a single, heavily commented script, prints a report, and saves two plots: a **scatter plot** of the points and a **convergence plot** showing the estimate approaching the true value.
 
-![Scatter plot of random points inside and outside a quarter circle](images/scatter_plot.png)
+![Scatter plot of random points inside and outside a quarter circle](scatter_plot.png)
 
 ---
 
