@@ -204,7 +204,7 @@ Notice how the actual error (third column) stays close to the typical error pred
 
 ### Plot 1: Scatter plot (`images/scatter_plot.png`)
 
-![Scatter plot](images/scatter_plot.png)
+![Scatter plot](scatter_plot.png)
 
 - **Blue dots** landed inside the quarter circle, **red dots** landed outside, and the **black arc** is the circle's boundary.
 - The ratio of blue dots to all dots is close to π/4 ≈ 0.785. Multiply by 4 and you get the estimate shown in the title.
@@ -212,7 +212,7 @@ Notice how the actual error (third column) stays close to the typical error pred
 
 ### Plot 2: Convergence plot (`images/convergence_plot.png`)
 
-![Convergence plot](images/convergence_plot.png)
+![Convergence plot](convergence_plot.png)
 
 - The **blue line** is the running estimate of π after N points. It starts wildly off with few points, then settles.
 - The **red dashed line** is the true value of π.
